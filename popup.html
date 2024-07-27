@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="popup.css">
+    <title>Tracy</title>
+</head>
+<body>
+    <header>
+        <div class="header">
+            <div class="left-icons">
+                <img id="notification-icon" src="https://cdn-icons-png.flaticon.com/512/1827/1827375.png" class="icon bell-icon" alt="Notifications">
+                <img id="close-button" src="https://cdn-icons-png.flaticon.com/512/1828/1828778.png" class="icon" alt="Close">
+            </div>
+            <h1>Tracy</h1>
+        </div>
+    </header>
+    <div class="container">
+        <div class="tabs">
+            <div id="orders-tab" class="tab active">Orders</div>
+            <div id="wishlists-tab" class="tab">Wishlist</div>
+            <div id="carts-tab" class="tab">Cart</div>
+        </div>
+        <div id="orders" class="tab-content active">
+            <ul id="orders-data" class="product-list"></ul>
+        </div>
+        <div id="wishlists" class="tab-content">
+            <ul id="wishlist-data" class="product-list"></ul>
+        </div>
+        <div id="carts" class="tab-content">
+            <ul id="cart-data" class="product-list"></ul>
+        </div>
+    </div>
+    <div class="container">
+        <div class="interests">
+            <h2>Interests</h2>
+            <!-- Interests will be dynamically populated here -->
+        </div>
+    </div>
+    <!-- Share Popup HTML -->
+<div id="share-popup" class="share-popup hidden">
+  <span id="close-popup" class="close">&times;</span>
+  <div class="share-popup-content">
+    <div class="share-icons">
+      <a id="whatsapp-share" href="#" class="share-icon" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+      </a>
+      <a id="twitter-share" href="#" class="share-icon" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter">
+      </a>
+      <a id="facebook-share" href="#" class="share-icon" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
+      </a>
+      <a id="instagram-share" href="#" class="share-icon" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+      </a>
+      <a id="snapchat-share" href="#" class="share-icon" target="_blank">
+        <img src="https://www.1min30.com/logo/wp-content/uploads/2017/08/Snapchat-Logo.png" alt="Snapchat">
+      </a>
+    </div>
+  </div>
+</div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
